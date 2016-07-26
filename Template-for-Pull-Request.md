@@ -1,6 +1,3 @@
-An exemple for you send to us a PullRequest
-
----
 <img src="http://i.giphy.com/xT0GqGUyFPeYYmYD5K.gif" width="200">
 
 ## What?
