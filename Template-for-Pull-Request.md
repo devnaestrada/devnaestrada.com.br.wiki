@@ -1,5 +1,3 @@
-# Template for Pull Request
-
 An exemple for you send to us a PullRequest
 
 ---
