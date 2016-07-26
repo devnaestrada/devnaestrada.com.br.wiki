@@ -11,8 +11,7 @@ A good phase that explain What you did
 ## Code
 
 ```
-<img src="http://i.giphy.com/xT0GqGUyFPeYYmYD5K.gif" width="200">
-
+<img src="http://i.giphy.com/xT0GqGUyFPeYYmYD5K.gif" width="200"> // Use a new best gif!
 ## What?
 A good phase that explain What you did
 
