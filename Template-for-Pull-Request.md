@@ -1,20 +1,8 @@
-<img src="http://i.giphy.com/xT0GqGUyFPeYYmYD5K.gif" width="200">
+![your incredible giphy](url)
 
-## What?
-A good phase that explain What you did
+### What?
+<!-- Describe what you are supposed to accomplish here -->
 
----
-![Screenshoot here](https://cloud.githubusercontent.com/assets/722757/17076246/1ea62de2-5084-11e6-85b2-b6b45744c68f.png)
-
----
-
-## Code
-
-```
-<img src="http://i.giphy.com/xT0GqGUyFPeYYmYD5K.gif" width="200"> // Use a new best gif!
-## What?
-A good phase that explain What you did
-
----
-![Screenshoot here](https://cloud.githubusercontent.com/assets/722757/17076246/1ea62de2-5084-11e6-85b2-b6b45744c68f.png)
-```
+_____
+![screenshot please](url)
+<!-- Would you please show us what you are doing? -->
