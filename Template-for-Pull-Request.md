@@ -1,3 +1,4 @@
+```
 ![your incredible giphy](url)
 
 ### What?
@@ -6,3 +7,4 @@
 _____
 ![screenshot please](url)
 <!-- Would you please show us what you are doing? -->
+```
